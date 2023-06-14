@@ -1,0 +1,1 @@
+HouseMate es una pequeña app a modo de demostración desarrollada como proyecto de fin de curso para el grado superior D.A.M
